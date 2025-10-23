@@ -1,0 +1,6 @@
+print("creating white space")
+print("Input three pet name")
+first_pet = str(input("Pet 1"))
+second_pet = str(input("Pet 2"))
+third_pet = str(input("Pet 3").capitalize)
+print("Names of pet: \n\t"+ first_pet + "\n\t" + second_pet + "\n\t" + third_pet)
